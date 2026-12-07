@@ -1,26 +1,29 @@
-# BeanZen - Android releases
+# Beanzen for Android
 
-BeanZen is a coffee brewing app for Bluetooth kitchen scales: live weight, dose,
-brew timer, flow rate, brew ratio and charts on a single screen. This repository
-publishes Android builds on the Releases page only; the source code is not published.
+Scan a roaster’s QR code to open a recipe, follow it with or without Bluetooth
+scales, and save and share your brews. With Bluetooth scales, Beanzen charts live
+weight and flow. In NO BT SCALE mode, it shows the recipe’s planned weight and flow
+while the timer runs.
 
 ## Install
 
-1. Download the latest `Beanzen-YYMMDD.apk` from
-   [Releases](https://github.com/securny/beanzen/releases).
-   Android 12 or newer is required.
-2. On the phone, allow installation from unknown sources for your browser or
-   file manager, then open the APK.
-3. Grant the Bluetooth permission when asked - it is the only permission the app
-   requests, used solely to connect to the scale.
+Beanzen requires Android 12 or later. Find both APKs on the [Releases page](https://github.com/securny/beanzen/releases).
 
-Builds are signed with a development key. If a previous build refuses to update
-(`INSTALL_FAILED_UPDATE_INCOMPATIBLE`), uninstall the old one first.
+- **Beanzen-YYMMDD.apk** works across supported Android architectures. Choose it if you are unsure.
+- **Beanzen-YYMMDD-arm64.apk** is a smaller download for devices that support `arm64-v8a`.
+
+Open the APK on your phone. Android may ask you to allow installs from the browser
+or file manager you used. If you already use a GitHub build, install the update
+over it to keep your journal. Grant Bluetooth access to find and connect to
+scales, and camera access to scan QR codes and coffee labels.
 
 ## Releases
 
 | Release | Date | Notes |
 |---|---|---|
+| [Beanzen-261207](https://github.com/securny/beanzen/releases/tag/261207) | 2026-12-07 | Follow recipes without Bluetooth scales, with step timing and animated flow bars. Switch recipes during a brew. Universal APK 57.2 MB, ARM64 APK 38.3 MB. |
+| [Beanzen-261204](https://github.com/securny/beanzen/releases/tag/261204) | 2026-12-04 | Scan a roaster’s QR code or a coffee bag label. Follow recipes, repeat recorded brews, and see result counts in History. |
+| [Beanzen-261021](https://github.com/securny/beanzen/releases/tag/261021) | 2026-10-21 | Add up to 10 photos per record, import gear photos from Beanconqueror, and use HOLD to freeze the displayed weight during a pour. |
 | [Beanzen-261017.2](https://github.com/securny/beanzen/releases/tag/261017.2) | 2026-10-17 | Android 12 fix. On Android 12 the app no longer closes when it connects to a scale. Beanzen now requires Android 12 or newer. |
 | [Beanzen-261017](https://github.com/securny/beanzen/releases/tag/261017) | 2026-10-17 | GaggiMate. Add a GaggiMate part to a brewer, enter the machine address and turn on Use for brewing: the brew screen takes weight, pressure, temperature and flow from the machine over Wi-Fi instead of a Bluetooth scale, and after the shot the record is replaced with the machine's shot file. In brew details all channels are on one chart with chips to show or hide each one. Beanconqueror import brings pressure and temperature curves too. LFSmart scales get the current time right after connecting. |
 | [Beanzen-261014](https://github.com/securny/beanzen/releases/tag/261014) | 2026-10-14 | Import from Beanconqueror: + in History, pick the export folder or zip, check the preview; coffees, bags, grinders, brewers, water and brews with weight curves and photos are imported, repeated imports add only new records, Override rewrites them. Devices and Water in History are combined into Gear. Info notes for grinders, brewers and water. Fixes: + on every History segment, no empty sheet after returning from a card, elevation 1,800 or 1.800 is read as 1800 m. |
@@ -31,4 +34,4 @@ Builds are signed with a development key. If a previous build refuses to update
 
 ## Feedback
 
-Open an issue in this repository and name your scale model.
+Open an issue in this repository and include your Android version. For Bluetooth issues, include your scale model.
